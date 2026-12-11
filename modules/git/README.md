@@ -303,7 +303,6 @@ zstyle ':prezto:module:git:alias' skip 'yes'
 
 ### Tag (t)
 
-- `gt` lists tags or creates tag.
 - `gtl` lists tags matching pattern.
 - `gts` creates a signed tag.
 - `gtv` validate a signed tag.
